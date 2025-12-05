@@ -1,7 +1,7 @@
 import random
 
 dolphin_facts = [
-    "Dolphins sleep with one half of their brain at a time.",
+    "Dolphins sleep with one half of their brain at a time. WOW",
     "Dolphins can recognize themselves in a mirror.",
     "A group of dolphins is called a pod.",
     "Dolphins communicate using whistles and body language.",
